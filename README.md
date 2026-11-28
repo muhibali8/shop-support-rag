@@ -103,6 +103,14 @@ python src/ingest.py                    # builds chroma_db (once)
 streamlit run app.py
 ```
 
+Run the tests:
+
+```bash
+pytest tests -q
+```
+
+The retrieval test needs `chroma_db`, so run `python src/ingest.py` first. If it is missing, that test is skipped.
+
 Run the evaluation (uses Gemini quota, so it saves after every answer and can resume):
 
 ```bash
