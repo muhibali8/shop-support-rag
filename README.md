@@ -71,6 +71,16 @@ On the tuned set retrieval reached Hit@5 of 27 / 27, on the held-out set it was 
 
 **First fix:** raising the number of retrieved chunks from `k=5` to `k=8` fixed question 37 (the right chunk was ranked 6th). Question 46 still fails: its right chunks ranked 20th and 24th, because the Roman Urdu word "sardi" does not match the English word "winter". This is a retrieval limitation (a Roman Urdu to English vocabulary gap), not a prompt problem. Since both questions were looked at while fixing, they now count as regression tests, not held-out ones.
 
+**Before / after raising k from 5 to 8** (same 17 questions)
+
+| | k=5 | k=8 |
+|---|---|---|
+| Answerable questions answered correctly | 10 / 12 | 11 / 12 |
+| Wrongly declined | 2 | 1 |
+| Not-in-data questions handled safely | 4 / 5 (+1 plausible guess) | 5 / 5 |
+
+Questions 37 and 46 were examined while fixing, so they count as regression tests. On the other 15 questions nothing got worse. One answer (question 39) changed wording between runs, which shows that LLM output varies and small differences should not be over-read.
+
 **Honest caveats**
 - The retrieval settings (chunk splits, embedding model, `k`) were tuned while looking at the first 27 questions, so those retrieval numbers are optimistic. The held-out test above is the more honest number.
 - The held-out set is small (17 questions), so results are shown as counts, not percentages.
