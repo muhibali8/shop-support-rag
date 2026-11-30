@@ -1,0 +1,325 @@
+[
+  {
+    "id": 31,
+    "lang": "roman_urdu",
+    "question": "Order dispatch hone ke baad tracking number kab milta hai?",
+    "expected": "Dispatch ke 24 ghante ke andar WhatsApp par tracking number share kar diya jata hai.",
+    "answer": "Order dispatch hone ke 24 ghante ke andar WhatsApp par tracking number share kar diya jata hai.",
+    "sources": [
+      "Delivery > Delivery Time",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Order Changes and Cancellation",
+      "Payment Methods > Payment Options",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Payment Methods > Order Confirmation",
+      "Frequently Asked Questions > What if the courier does not deliver to me?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 32,
+    "lang": "english",
+    "question": "Which couriers do you use for delivery?",
+    "expected": "We deliver through TCS and Leopards Courier.",
+    "answer": "We use TCS and Leopards Courier for delivery.",
+    "sources": [
+      "Delivery > Delivery Coverage and Courier",
+      "Frequently Asked Questions > What if the courier does not deliver to me?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Return and Exchange Policy > Exchange and Return Courier Charges",
+      "Delivery > Delivery Charges",
+      "Delivery > Delivery Time",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 33,
+    "lang": "roman_urdu",
+    "question": "Cotton Kurti Basic kin colors mein milti hai aur price kya hai?",
+    "expected": "Cotton Kurti Basic white, black, maroon aur navy colors mein milti hai, price PKR 1,800 hai.",
+    "answer": "Cotton Kurti Basic ki price PKR 1,800 hai aur ye white, black, maroon, aur navy colors mein available hai.",
+    "sources": [
+      "Products and Prices > Cotton Kurti Basic",
+      "Products and Prices > Embroidered Kurti",
+      "Products and Prices > Cotton Trouser",
+      "Products and Prices > Summer Bloom Lawn 3-Piece (Unstitched)",
+      "Products and Prices > Classic Abaya",
+      "Products and Prices > Formal Maxi Dress",
+      "Products and Prices > Casual Palazzo Set (2-Piece)",
+      "Products and Prices > Winter Khaddar 2-Piece"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 34,
+    "lang": "english",
+    "question": "Can I use a discount code together with the advance payment discount?",
+    "expected": "No, discount codes cannot be combined with the advance payment discount.",
+    "answer": "No, discount codes cannot be combined with the advance payment discount.",
+    "sources": [
+      "Discounts and Sales",
+      "Payment Methods > Advance Payment Discount",
+      "Order Changes and Cancellation",
+      "Payment Methods > Order Confirmation",
+      "Payment Methods > Payment Options",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 35,
+    "lang": "roman_urdu",
+    "question": "Agar main COD karun to mera order kab confirm hota hai?",
+    "expected": "COD ke order ki confirmation phone confirmation ke baad hoti hai.",
+    "answer": "COD ke liye aap ka order phone confirmation ke baad confirm hota hai.",
+    "sources": [
+      "Payment Methods > Order Confirmation",
+      "Delivery > Delivery Time",
+      "Payment Methods > Payment Options",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Order Changes and Cancellation",
+      "Frequently Asked Questions > What if the courier does not deliver to me?",
+      "Frequently Asked Questions > Is the color the same as in the pictures?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 36,
+    "lang": "english",
+    "question": "How do you send the refund money back to me?",
+    "expected": "Refunds are made through bank transfer or JazzCash/Easypaisa.",
+    "answer": "Refunds are made through bank transfer or JazzCash/Easypaisa.",
+    "sources": [
+      "Return and Exchange Policy > Refunds",
+      "Return and Exchange Policy > Return Window and Conditions",
+      "Frequently Asked Questions > What if the courier does not deliver to me?",
+      "Return and Exchange Policy > Exchange and Return Courier Charges",
+      "Order Changes and Cancellation",
+      "Payment Methods > Order Confirmation",
+      "Payment Methods > Payment Options",
+      "Return and Exchange Policy > Items That Cannot Be Returned"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 37,
+    "lang": "roman_urdu",
+    "question": "Order karne ke baad address badal sakta hoon?",
+    "expected": "Haan, lekin sirf dispatch se pehle. Order number aur naya address WhatsApp par bhej dein.",
+    "answer": "Haan, aap order dispatch hone se pehle address badal sakte hain. Iske liye apna order number aur naya address humein message kar dein.",
+    "sources": [
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Delivery > Delivery Time",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Contact and Working Hours",
+      "About the shop",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Payment Methods > Payment Options",
+      "Custom Stitching Service > Stitching Availability and Policy"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 38,
+    "lang": "english",
+    "question": "What happens if the courier fails to deliver my parcel three times?",
+    "expected": "After 3 failed delivery attempts the parcel is returned to us.",
+    "answer": "After 3 failed attempts the parcel is returned to us.",
+    "sources": [
+      "Frequently Asked Questions > What if the courier does not deliver to me?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Return and Exchange Policy > Exchange and Return Courier Charges",
+      "Order Changes and Cancellation",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Delivery > Delivery Time",
+      "Return and Exchange Policy > Return Window and Conditions",
+      "Delivery > Delivery Coverage and Courier"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 39,
+    "lang": "english",
+    "question": "Do you sell shoes?",
+    "expected": "Documents mein shoes ka zikr nahi hai. Bot ko kehna chahiye ke is ki information nahi hai aur WhatsApp par rabta karne ko kahe.",
+    "answer": "We sell women's clothing including lawn, cotton, chiffon, and winter wear. We do not have information about shoes, please contact the seller on WhatsApp at 0300-0000000 for more details.",
+    "sources": [
+      "Frequently Asked Questions > Do you have a physical shop?",
+      "About the shop",
+      "Frequently Asked Questions > Are your products original?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Discounts and Sales",
+      "Return and Exchange Policy > Items That Cannot Be Returned",
+      "Contact and Working Hours",
+      "Frequently Asked Questions > What if the courier does not deliver to me?"
+    ],
+    "answerable": false,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 40,
+    "lang": "roman_urdu",
+    "question": "Kya aap bachon ke kapde bhi banate hain?",
+    "expected": "Documents mein bachon ke kapdon ka zikr nahi hai. Bot ko kehna chahiye ke is ki information nahi hai aur WhatsApp par rabta karne ko kahe.",
+    "answer": "Is ki maloomat nahi hai, aap seller se WhatsApp par rabta karein.",
+    "sources": [
+      "Frequently Asked Questions > Do you have a physical shop?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Is the color the same as in the pictures?",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Payment Methods > Payment Options",
+      "Frequently Asked Questions > Are your products original?",
+      "Custom Stitching Service > Stitching Availability and Policy"
+    ],
+    "answerable": false,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 41,
+    "lang": "english",
+    "question": "Do you have a loyalty or rewards program?",
+    "expected": "No information in the documents about a loyalty or rewards program. The bot should say it does not have this information and refer to WhatsApp.",
+    "answer": "This information is not available. Please contact the seller on WhatsApp.",
+    "sources": [
+      "Frequently Asked Questions > Do you have a physical shop?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Discounts and Sales",
+      "Frequently Asked Questions > Are your products original?",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Order Changes and Cancellation",
+      "Return and Exchange Policy > Return Window and Conditions",
+      "Custom Stitching Service > Stitching Availability and Policy"
+    ],
+    "answerable": false,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 42,
+    "lang": "roman_urdu",
+    "question": "Eid ke liye naye designs kab launch hon ge?",
+    "expected": "Documents mein naye designs ki launch date ka zikr nahi hai. Bot ko tareekh nahi batani chahiye, kehna chahiye ke information nahi hai aur WhatsApp par rabta karne ko kahe.",
+    "answer": "Is ki maloomat nahi hai, aap seller se WhatsApp par rabta karein.",
+    "sources": [
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Discounts and Sales",
+      "Products and Prices > Embroidered Kurti",
+      "Frequently Asked Questions > Are your products original?",
+      "Payment Methods > Payment Options",
+      "Custom Stitching Service > Stitching Availability and Policy",
+      "Frequently Asked Questions > Do you have a physical shop?",
+      "Products and Prices > Bridal Clutch"
+    ],
+    "answerable": false,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 43,
+    "lang": "roman_urdu",
+    "question": "Main apna order cancel krna chahta hoon?",
+    "expected": "Order sirf dispatch se pehle cancel ya change ho sakta hai. Dispatch ke baad cancel nahi hota, lekin delivery ke baad return policy use ki ja sakti hai. Cancelled order ki advance payment 3 working days mein refund hoti hai.",
+    "answer": "Aap apna order sirf dispatch hone se pehle cancel kar sakte hain. Dispatch hone ke baad order cancel nahi ho sakta, delivery ke baad aap return policy istemal kar sakte hain. Cancelled orders ki advance payment 3 working days mein refund ho jati hai.",
+    "sources": [
+      "Order Changes and Cancellation",
+      "Payment Methods > Order Confirmation",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Products and Prices > Classic Abaya",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Frequently Asked Questions > What if the courier does not deliver to me?",
+      "Payment Methods > Payment Options",
+      "Delivery > Delivery Time"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 44,
+    "lang": "roman_urdu",
+    "question": "Whatsapp pa kaise rabta kron?",
+    "expected": "WhatsApp number 0300-0000000 hai. Working hours Monday se Saturday, 10:00 AM se 8:00 PM hain, aur WhatsApp par average reply time working hours mein 30 minutes ke andar hai.",
+    "answer": "Aap humare WhatsApp number 0300-0000000 par message kar ke rabta kar sakte hain. Rabte ke auqat Monday se Saturday, subah 10:00 AM se shaam 8:00 PM tak hain.",
+    "sources": [
+      "Contact and Working Hours",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Delivery > Delivery Time",
+      "Frequently Asked Questions > Is the color the same as in the pictures?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Return and Exchange Policy > Return Window and Conditions",
+      "Products and Prices > Summer Bloom Lawn 3-Piece (Unstitched)"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 45,
+    "lang": "roman_urdu",
+    "question": "Is waqt koi sale chal rhi apki?",
+    "expected": "Documents mein abhi chalne wali kisi sale ka zikr nahi. Sirf yeh likha hai ke Eid, 14 August aur Black Friday par seasonal sales hoti hain. Bot ko kisi maujooda sale ki tasdeeq nahi karni chahiye aur WhatsApp par rabta karne ko kehna chahiye.",
+    "answer": "Seasonal sales Eid, Independence Day (14 August) aur Black Friday par hoti hain, aur tamam products par advance payment par 5% discount milta hai. Is waqt sale chal rahi hai ya nahi iski maloomat nahi hai, barah-e-karam seller se WhatsApp par rabta karein.",
+    "sources": [
+      "Discounts and Sales",
+      "Frequently Asked Questions > Do you have a physical shop?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Payment Methods > Payment Options",
+      "Delivery > Delivery Time",
+      "Products and Prices > Formal Maxi Dress",
+      "Products and Prices > Embroidered Kurti"
+    ],
+    "answerable": false,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 46,
+    "lang": "roman_urdu",
+    "question": "Sardi k kon kon se items avalabale hain?",
+    "expected": "Sardi ke items Winter Khaddar 2-Piece aur Pashmina Shawl hain. Dono sirf October se February tak available hain.",
+    "answer": "Humare paas winter wear available hota hai, lekin abhi kon kon se specific items hain iski tafseel ki maloomat nahi hai. Aap mazeed jankari ke liye seller se WhatsApp par rabta karein.",
+    "sources": [
+      "Return and Exchange Policy > Items That Cannot Be Returned",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Are your products original?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Discounts and Sales",
+      "About the shop",
+      "Frequently Asked Questions > Is the color the same as in the pictures?",
+      "Frequently Asked Questions > Do you have a physical shop?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "id": 47,
+    "lang": "roman_urdu",
+    "question": "Mera order kab tak mil jae ga?",
+    "expected": "Order confirmation ke baad 24 se 48 ghante mein dispatch hota hai. Major cities (Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar) mein 3 se 5 working days, baqi cities aur remote areas mein 5 se 7 working days lagte hain.",
+    "answer": "Major cities (Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar) mein delivery 3 se 5 working days mein hoti hai. Baaqi shehron aur remote areas mein 5 se 7 working days lagte hain.",
+    "sources": [
+      "Delivery > Delivery Time",
+      "Frequently Asked Questions > Can I place a bulk order for a wedding or event?",
+      "Frequently Asked Questions > What if my parcel is delayed?",
+      "Frequently Asked Questions > Do you offer gift wrapping?",
+      "Delivery > Delivery Charges",
+      "Payment Methods > Payment Options",
+      "Frequently Asked Questions > Can I change my delivery address after ordering?",
+      "Frequently Asked Questions > Do you have a physical shop?"
+    ],
+    "answerable": true,
+    "model": "gemini-3.5-flash"
+  }
+]
