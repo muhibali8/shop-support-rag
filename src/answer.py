@@ -28,6 +28,7 @@ def ask_llm(prompt, model=None, retries=6):
       if e.code !=429:
         raise
       if "PerDay" in str(e):                                  # naya
+        print("Rozana ka quota khatam")
         raise RuntimeError("Rozana (per day) ki limit khatam")
       print(f"Try {i+1} fail (rate limit)")
 
