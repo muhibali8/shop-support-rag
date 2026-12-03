@@ -109,6 +109,7 @@ requirements.txt
 ```bash
 pip install -r requirements.txt
 export GEMINI_API_KEY="your-key"        # Windows: set GEMINI_API_KEY=your-key
+export SHOP_NAME="Your Shop"            # optional, defaults to "Zara's Boutique"
 python src/ingest.py                    # builds chroma_db (once)
 streamlit run app.py
 ```
@@ -132,6 +133,7 @@ On Streamlit Cloud the key goes into the app's Secrets, and `app.py` builds `chr
 ## Known limitations
 
 - **Latency:** retrieval takes about 0.2 s, but the Gemini call takes roughly 6 s on average and can be slower when the model is under heavy demand (503 errors). The app retries and then shows a friendly message.
+- **Overload handling:** when the main Gemini model returns 503 (high demand), the app retries and then falls back to a second model. If both are overloaded, the customer sees a polite "try again later" message.
 - **Free tier:** the Gemini free tier has a daily request limit.
 - **Small data:** the sample shop has 37 chunks. Behaviour on a large catalogue is untested.
 - **Retrieval noise:** with `k=5`, a few unrelated chunks come back with the correct one. The prompt tells the model to ignore them, which works on the test set but is not guaranteed.
